@@ -48,3 +48,4 @@
           tag = '<provider android:name="momidul.dns.DnsttProvider" android:authorities="${applicationId}.dnstt" android:exported="false" android:process=":RunSoLibDaemon" />\n    </application>'
           open(f, 'w').write(s.replace('</application>', tag, 1))
           PY
+          
